@@ -27,7 +27,7 @@ Following result can be obtained in two ways
 `VALUES( 'Product'[Group])`
 `)`
 
-**To Get the Percentage **
+**To Get the Percentage**
 
 `%Prod Sales in Group = DIVIDE([revenue], `
 `[sales Allexcept])`
